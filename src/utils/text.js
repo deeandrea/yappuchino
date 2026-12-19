@@ -35,24 +35,42 @@ function cleanAniListDescription(description, siteUrl) {
   return `${cleanDescription.slice(0, 300)}... [read morwe](${siteUrl})`;
 }
 
-function extractCreatorHandle(urlStr) {
+async function resolveFinalUrl(urlStr, timeoutMs = 2500) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    const url = new URL(urlStr);
-    const pathParts = url.pathname.split('/').filter(Boolean);
-    const hostname = url.hostname.replace(/^www\./, '');
-
-    if (hostname.includes('tiktok')) {
-      return pathParts.find((part) => part.startsWith('@')) || 'TikTok Creator';
-    }
-
-    if (hostname.includes('twitter.com') || hostname.includes('x.com')) {
-      return pathParts[0] ? `@${pathParts[0]}` : 'Twitter User';
-    }
-
-    return 'Creator';
+    const res = await fetch(urlStr, {
+      method: 'GET',
+      redirect: 'follow',
+      signal: controller.signal,
+    });
+    return res.url || urlStr;
   } catch {
-    return 'Creator';
+    return urlStr;
+  } finally {
+    clearTimeout(timer);
   }
+}
+
+function replaceUrlsWithProxy(text, domainMap) {
+  const regex = createUrlRegex(domainMap);
+
+  return text.replace(regex, (match) => {
+    try {
+      const parsed = new URL(match);
+      const hostname = parsed.hostname.toLowerCase();
+      const matchedDomain = Object.keys(domainMap).find(
+        (domain) => hostname === domain || hostname.endsWith(`.${domain}`)
+      );
+
+      if (!matchedDomain) return match;
+
+      parsed.hostname = domainMap[matchedDomain];
+      return parsed.toString();
+    } catch {
+      return match;
+    }
+  });
 }
 
 function createUrlRegex(domainMap) {
@@ -66,8 +84,9 @@ function createUrlRegex(domainMap) {
 module.exports = {
   cleanAniListDescription,
   createUrlRegex,
-  extractCreatorHandle,
   formatUptime,
   getRandomItem,
+  replaceUrlsWithProxy,
+  resolveFinalUrl,
   truncate,
 };

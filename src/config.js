@@ -17,6 +17,10 @@ module.exports = {
     'tiktok.com': 'kktiktok.com',
     'vm.tiktok.com': 'kktiktok.com',
     'vt.tiktok.com': 'kktiktok.com',
+    'facebook.com': 'facebed.com',
+    'm.facebook.com': 'facebed.com',
+    'web.facebook.com': 'facebed.com',
+    'fb.watch': 'facebed.com',
   },
   CUTE_STATUSES: [
     { text: 'nyan nyan 🐾', type: ActivityType.Playing },

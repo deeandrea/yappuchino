@@ -4,7 +4,6 @@ const config = require('../config');
 const { safeSend } = require('../utils/discord');
 const {
   createUrlRegex,
-  extractCreatorHandle,
   getRandomItem,
   truncate,
 } = require('../utils/text');
@@ -45,7 +44,6 @@ async function handleUrlFixes(message) {
       fixedEntries.push({
         originalUrl: cleanMatch,
         proxyUrl: parsedUrl.toString(),
-        handle: extractCreatorHandle(cleanMatch),
       });
 
       originalText = originalText.split(cleanMatch).join('');
@@ -96,9 +94,9 @@ async function handleUrlFixes(message) {
     embed.setDescription(`> 💬 *${cleanedText}*`);
   }
 
-  fixedEntries.forEach((entry) => {
+  fixedEntries.forEach((entry, index) => {
     embed.addFields({
-      name: `creator: ${entry.handle}`,
+      name: fixedEntries.length > 1 ? `source #${index + 1}` : 'original post',
       value: `[click to view owiginal](${entry.originalUrl})`,
       inline: false,
     });
