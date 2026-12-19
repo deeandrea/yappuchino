@@ -54,6 +54,9 @@ she runs on gemini 1.5 flash, and the last 40 messages in each channel live in m
 📺 **anime & manga recommendations**
 type `{Jujutsu Kaisen}` for anime or `<Chainsaw Man>` for manga and she'll bring back the cover art and a little description from anilist 🍓
  
+🎮 **guess the anime**
+run `bp.guessanime` and she picks one of the 150 most popular anime on anilist, then shows its synopsis with the title blanked out. the first person to guess it wins, and hints unlock as the round goes on ✨
+ 
 🛡️ **calm even at rush hour**
 locks and cooldowns around the ai replies mean a lively group chat won't make her stall or crash (˶ˆᗜˆ˵)
  
@@ -78,6 +81,7 @@ locks and cooldowns around the ai replies mean a lively group chat won't make he
 | :--- | :--- |
 | `{Anime Title}` | searches anilist for an anime 🌟 |
 | `<Manga Title>` | searches anilist for a manga 📖 |
+| `bp.guessanime` | guess a popular anime from its synopsis and hints (`skip` to give up) 🎮 |
 | `@yappuchino <msg>` | answers like a magic 8-ball when ai chat is off 🎱 |
  
 ### 🧹 behind the counter (moderation & dev)
