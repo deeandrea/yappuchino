@@ -1,179 +1,205 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FFB6C1,FF91A4&height=250&section=header&text=yappuchino&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=fixing%20messy%20links,%20one%20embed%20at%20a%20time&descAlignY=60&descSize=22&animation=twinkling" alt="yappuchino Banner">
-
-*The elegant, effortless solution to messy social media links, now has a cutie AI integration within!*
-
-<div align="center">
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FFC0CB,FFB6C1,D8B4E2&height=260&section=header&text=yappuchino&fontSize=80&fontColor=765665&fontAlignY=38&desc=a%20coquette%20caf%C3%A9%20for%20your%20discord%20server&descAlignY=60&descSize=22&descAlign=50&animation=twinkling" alt="yappuchino banner">
+ 
+˚₊‧꒰ა ☆ ໒꒱ ‧₊˚
+ 
+### ୨୧ &nbsp; yappuchino &nbsp; ୨୧
+ 
+*a little discord bot who fixes your broken embeds*
+*and yaps with you when you ask her to* ♡
+ 
+<br>
+ 
 <a href="https://nodejs.org/en/download/">
-  <img src="https://img.shields.io/badge/Node.js-18.x+-FFB6C1?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Node.js-18.x+-FFB6C1?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=765665" alt="Node.js">
 </a>
 <a href="https://discord.js.org/">
-  <img src="https://img.shields.io/badge/Discord.js-v14+-FFC0CB?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js">
-</a>
-<a href="https://ai.google.dev/">
-  <img src="https://img.shields.io/badge/Powered%20by-Gemini%20AI-blue?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini AI">
+  <img src="https://img.shields.io/badge/Discord.js-v14+-FFC0CB?style=for-the-badge&logo=discord&logoColor=white&labelColor=765665" alt="Discord.js">
 </a>
 <a href="https://www.mongodb.com/">
-  <img src="https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Database-MongoDB-D8B4E2?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=765665" alt="MongoDB">
 </a>
-
+ 
+<br><br>
+ 
+୨୧ ━━━━━━━━ ♡ ━━━━━━━━ ୨୧
+ 
 </div>
-
-</div>
-
+ 
 <br>
-
-> **Discord embeds are hit-or-miss. yappuchino never misses.**
-> She monitors your chat, swaps broken TikTok/Twitter links with working proxies, and now features a persistent AI chat powered by Google Gemini that remembers your conversations across restarts.
-
-<div align="center"> ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ </div>
-
-## 📑 Table of Contents
-* [✨ Key Features](#features)
-* [⌨️ The Command Menu](#command-menu)
-* [🚀 Installation & Setup](#setup)
-* [🔒 Required Intents](#permissions)
-* [🛠️ Troubleshooting](#troubleshooting)
-
-<div align="center"> ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ </div>
-
+ 
+> 🎀 **welcome to the café!**
+> discord doesn't always embed tiktok and twitter links properly, so yappuchino plays barista: she watches the chat, swaps broken links for ones that work, and tidies up the original. she can also chat using google gemini, and she keeps her memories in mongodb, so a restart never makes her forget you ♡
+ 
+<br>
+ 
+<div align="center">
+ 
+[🌸 now serving](#features) ・ [☕ the menu](#command-menu) ・ [🎀 opening the café](#setup) ・ [🔑 house rules](#permissions) ・ [🫧 ask the barista](#troubleshooting)
+ 
+˚₊‧꒰ა ☆ ໒꒱ ‧₊˚
+ 
+</div>
+ 
 <a name="features"></a>
-## ✨ Key Features
-
-💖 **Seamless Auto-Fixing**
-Paste a `twitter.com`, `x.com`, or `tiktok.com` link. yappuchino instantly swaps it to a working proxy (`fxtwitter` / `kktiktok`), deletes the original, and keeps the chat clean while crediting the sender.
-
-🧠 **Persistent AI Memory**
-Powered by **Gemini 1.5 Flash** and **MongoDB**. yappuchino remembers the last 40 messages in a channel even if the bot restarts. She actually knows who she's talking to!
-
-📖 **Integrated AniList Search**
-Looking for a new show? Type `{Jujutsu Kaisen}` for anime or `<Chainsaw Man>` for manga to get high-res art and descriptions instantly.
-
-🛡️ **Smart Concurrency**
-Built-in locks and cooldowns ensure the AI doesn't crash during busy group chats, keeping responses snappy and stable.
-
-<div align="center"> ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ </div>
-
+## ꒰ა 🌸 now serving ໒꒱
+ 
+💌 **fixed links, fresh from the counter**
+post a `twitter.com`, `x.com`, `tiktok.com` or `facebook.com` (`fb.watch`) link and she swaps it for one that actually embeds (`fxtwitter`, `fxtiktok` or `facebed`). she deletes the original so the channel stays tidy, and she tells everyone who sent it ♡
+ 
+🧠 **a barista who remembers your order**
+she runs on gemini 1.5 flash, and the last 40 messages in each channel live in mongodb. restart the bot and she still knows what you were talking about ₊˚⊹
+ 
+📺 **anime & manga recommendations**
+type `{Jujutsu Kaisen}` for anime or `<Chainsaw Man>` for manga and she'll bring back the cover art and a little description from anilist 🍓
+ 
+🛡️ **calm even at rush hour**
+locks and cooldowns around the ai replies mean a lively group chat won't make her stall or crash (˶ˆᗜˆ˵)
+ 
+<div align="center">୨୧ ♡ ୨୧</div>
+ 
 <a name="command-menu"></a>
-## ⌨️ The Command Menu
-
-### 🌸 AI & Social
-
-| Command | Description |
+## ꒰ა ☕ the menu ໒꒱
+ 
+### 💬 chat & cuddles
+ 
+| command | what it does |
 | :--- | :--- |
-| `bp.enablechat` | Authorizes yappuchino to participate in the current channel. |
-| `bp.disablechat` | Silences the AI and clears the local channel memory. |
-| `bp.hug <@user>` | Wrap a friend in a big warm hug! |
-| `bp.pat <@user>` | Give someone soft headpats. |
-| `bp.avatar` | Grabs a high-res version of someone's pfp. |
-
-### 🔎 Search & Magic
-
-| Trigger | Description | 
-| :--- | :--- | 
-| `{Anime Title}` | Instant AniList anime search. | 
-| `<Manga Title>` | Instant AniList manga search. | 
-| `@yappuchino <msg>` | Quick Magic 8-Ball response (if AI chat is disabled). | 
-
-### 🛠️ Moderation & Developer
-
-| Command | Description | 
-| :--- | :--- | 
-| `bp.cwean <num>` | Bulk deletes messages (Requires `Manage Messages`). | 
-| `bp.stats` | **(Dev Only)** Shows ping, uptime, and memory usage. | 
-| `bp.restart` | **(Dev Only)** Safely shuts down the bot process. | 
-
-<div align="center"> ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ </div>
-
+| `bp.enablechat` | invites yappuchino to chat in this channel 💬 |
+| `bp.disablechat` | shushes the ai here and clears the channel's local memory 🤫 |
+| `bp.hug <@user>` | gives someone a big warm hug 🫂 |
+| `bp.pat <@user>` | gives someone soft headpats ✋🌸 |
+| `bp.avatar` | shows someone's profile picture in full size 🖼️ |
+ 
+### 🔎 search & fun
+ 
+| trigger | what it does |
+| :--- | :--- |
+| `{Anime Title}` | searches anilist for an anime 🌟 |
+| `<Manga Title>` | searches anilist for a manga 📖 |
+| `@yappuchino <msg>` | answers like a magic 8-ball when ai chat is off 🎱 |
+ 
+### 🧹 behind the counter (moderation & dev)
+ 
+| command | what it does |
+| :--- | :--- |
+| `bp.cwean <num>` | bulk deletes messages (needs `Manage Messages`) 🧹 |
+| `bp.stats` | shows ping, uptime and memory usage (dev only) 📊 |
+| `bp.restart` | shuts the bot process down (dev only) 🔌 |
+ 
+<div align="center">˚₊‧꒰ა ☆ ໒꒱ ‧₊˚</div>
+ 
 <a name="setup"></a>
-## 🚀 Installation & Setup
-
-### 1. Prerequisites
-* **Node.js** (v18+)
-* **MongoDB Atlas** account (or local instance)
-* **Google AI Studio** API Key (Gemini)
-
-### 2. Quick Start
+## ꒰ა 🎀 opening the café ໒꒱
+ 
+### 🧺 ingredients
+- 🌿 node.js 18 or newer
+- 🍃 a mongodb atlas account (a local mongodb works too)
+- ✨ a gemini api key from google ai studio
+ 
+### 💻 install
 ```bash
-git clone [https://github.com/deeandrea/yappuchino.git](https://github.com/deeandrea/yappuchino.git)
+git clone https://github.com/deeandrea/yappuchino.git
 cd yappuchino
 npm install express dotenv discord.js @google/generative-ai mongodb
 ```
-
-### 3. Environment Configuration
-Create a `.env` file in the root directory:
+ 
+### 🗝️ configure
+make a `.env` file in the project root:
 ```env
 DISCORD_TOKEN=your_bot_token
 GEMINI_API_KEY=your_gemini_key
 MONGO_URI=your_mongodb_connection_string
 PORT=3000
 ```
-
-### 4. Run the Bot
+ 
+### ☕ open the doors
 ```bash
 node index.js
 ```
-
-<div align="center"> ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ </div>
-
+ 
+and that's it, the café is open! ₊˚⊹ ♡
+ 
+<div align="center">୨୧ ♡ ୨୧</div>
+ 
 <a name="permissions"></a>
-## 🔒 Required Intents & Permissions
-
-* **Privileged Intents:** `Message Content Intent` (REQUIRED)
-* **Bot Permissions:**
-  * `Manage Messages` (To clean up links)
-  * `Embed Links` 
-  * `Read Message History`
-  * `Add Reactions`
-
-<div align="center"> ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ </div>
-
+## ꒰ა 🔑 house rules ໒꒱
+ 
+> ⚠️ turn on the **Message Content Intent** in the discord developer portal (it's a privileged one). she can't read anything without it!
+ 
+she also needs these permissions:
+ 
+| permission | why |
+| :--- | :--- |
+| 🧹 `Manage Messages` | to delete the original links |
+| 🔗 `Embed Links` | so her fixed links show up |
+| 📜 `Read Message History` | so she can see the chat |
+| 💖 `Add Reactions` | for reacting to messages |
+ 
+<div align="center">˚₊‧꒰ა ☆ ໒꒱ ‧₊˚</div>
+ 
 <a name="troubleshooting"></a>
-## 🛠️ Troubleshooting
-
+## ꒰ა 🫧 ask the barista ໒꒱
+ 
 <details>
-<summary><b>The AI isn't responding in my channel!</b></summary>
-Use <code>bp.enablechat</code> first! yappuchino respects your privacy and won't yap unless she's invited to that specific channel.
-</details>
-
-<details>
-
-<summary><b>The bot isn't deleting the original message when it fixes a link!</b></summary>
-
-yappuchino needs the <code>Manage Messages</code> permission in the specific channel to delete other users' messages. Check her role settings!
-
-</details>
-
-
-
-<details>
-
-<summary><b>The bot is online, but ignoring commands.</b></summary>
-
-Go to the Discord Developer Portal, navigate to the "Bot" tab, and ensure the <b>Message Content Intent</b> toggle is turned <b>ON</b>.
-
-</details>
-
-
-
-<details>
-
-<summary><b>I see an `UND_ERR_CONNECT_TIMEOUT` error in the console.</b></summary>
-
-Don't panic! This just means the Discord API or AniList API took too long to respond due to a brief internet hiccup. yappuchino has built-in safety nets that will catch this so she won't crash.
-
-</details>
-
+<summary><b>🫧 the ai isn't replying in my channel</b></summary>
+ 
 <br>
-
+ 
+run <code>bp.enablechat</code> there first! she only chats in channels where she's been invited ♡
+</details>
+ 
+<details>
+<summary><b>🫧 she fixes links but doesn't delete the original</b></summary>
+ 
+<br>
+ 
+she needs the <code>Manage Messages</code> permission in that specific channel. check the channel's permission overrides as well as her role!
+</details>
+ 
+<details>
+<summary><b>🫧 she's online but ignores commands</b></summary>
+ 
+<br>
+ 
+open the discord developer portal, go to the "Bot" tab, and make sure <b>Message Content Intent</b> is switched on.
+</details>
+ 
+<details>
+<summary><b>🫧 i see <code>UND_ERR_CONNECT_TIMEOUT</code> in the console</b></summary>
+ 
+<br>
+ 
+that just means the discord or anilist api was slow to answer, usually a tiny network hiccup. she catches the error and keeps going, so you can ignore it unless it happens constantly (っ´ω`)ﾉ
+</details>
+ 
+<br>
+ 
 <div align="center">
-  <h3>🤝 Contributing</h3>
-  <p>Let's make Discord a cuter place together! Pull requests for new features or bug fixes are always welcome.</p>
-
-  <a href="https://ko-fi.com/wenwen" target="_blank"><img src="https://img.shields.io/badge/Buy_Me_a_Cappuchino-%E2%98%95-FFB6C1?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy Me A Coffee"></a>
-
-  <br><br>
-  <sub>Made with 💖 by <a href="https://github.com/deeandrea">wenwen</a></sub>
+ 
+୨୧ ━━━━━━━━ ♡ ━━━━━━━━ ୨୧
+ 
+## ꒰ა 🍰 tip jar & contributing ໒꒱
+ 
+pull requests for bug fixes or new features are always welcome!
+let's make discord a cuter place together ♡
+ 
+<br>
+ 
+<a href="https://ko-fi.com/wenwen" target="_blank"><img src="https://img.shields.io/badge/Buy_Me_a_Cappuchino-%E2%98%95-FFB6C1?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=765665" alt="Buy Me a Cappuchino"></a>
+ 
+<br><br>
+ 
+<sub>today's palette</sub>
+<br>
+<img src="https://img.shields.io/badge/-%20%20%20%20%20%20-FFB6C1?style=flat-square" alt="#FFB6C1"><img src="https://img.shields.io/badge/-%20%20%20%20%20%20-FFC0CB?style=flat-square" alt="#FFC0CB"><img src="https://img.shields.io/badge/-%20%20%20%20%20%20-FFF5F7?style=flat-square" alt="#FFF5F7"><img src="https://img.shields.io/badge/-%20%20%20%20%20%20-D8B4E2?style=flat-square" alt="#D8B4E2"><img src="https://img.shields.io/badge/-%20%20%20%20%20%20-765665?style=flat-square" alt="#765665">
+ 
+<br>
+ 
+<sub>made with 💖 by <a href="https://github.com/deeandrea">wenwen</a></sub>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FFF5F7,FFC0CB,FFB6C1,D8B4E2&height=120&section=footer" alt="">
+ 
 </div>
+ 
